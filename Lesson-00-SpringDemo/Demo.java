@@ -1,7 +1,6 @@
 package edu.su.john.library;
 
 import edu.su.john.library.model.*;
-import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class Demo {
     public static void main(String[] args){
