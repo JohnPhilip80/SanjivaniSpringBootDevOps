@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="jioSim" class="edu.su.john.library.model.Jio"/>
+    <bean id="airtelSim" class="edu.su.john.library.model.Airtel"/>
+    <bean id="viSim" class="edu.su.john.library.model.VI"/>
+
+    <bean id="myMobile" class="edu.su.john.library.model.Mobile">
+        <constructor-arg name="brand" value="Samsung" />
+        <constructor-arg name="model" value="S26" />
+        <constructor-arg name="sim" ref="viSim" />
+    </bean>
+
+</beans>
